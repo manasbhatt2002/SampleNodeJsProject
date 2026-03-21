@@ -5,7 +5,7 @@ import {ApiResponse} from "../utils/ApiResponse.js";
 
 
 const nodeModelsCreate = async (data) => {
-    console.log("---------inside nodeModelCreate method------------")
+    // console.log("---------inside nodeModelCreate method------------")
     const node = await saleDatamodels.create(data);
 
     if (!node) {

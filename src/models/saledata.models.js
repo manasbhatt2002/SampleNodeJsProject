@@ -1,6 +1,5 @@
 import mongoose from "mongoose"
 
-
 const{Schema,model}= mongoose
 
 const saleDataSchema = new mongoose.Schema({
@@ -115,6 +114,7 @@ const reportSchema = new mongoose.Schema({
 
 
 export default mongoose.model("Reports",reportSchema)
+
 
 
 

@@ -9,3 +9,4 @@ const reports = asyncHandler(async(req,res)=>{
 export default{
     reports
 }
+

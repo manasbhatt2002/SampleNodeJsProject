@@ -9,3 +9,4 @@ router.put("/update/:id", saledataControllers.updateNodes)
 router.delete("/delete/:id", saledataControllers.deleteNodes)
 
 export default router;
+
